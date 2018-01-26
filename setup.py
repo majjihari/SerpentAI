@@ -1,6 +1,11 @@
 #!/usr/bin/env python
 from setuptools import setup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 try:
     import pypandoc
     long_description = pypandoc.convert('README.md', 'rst')
