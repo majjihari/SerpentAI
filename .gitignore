@@ -1,5 +1,4 @@
 .idea
-.vscode
 
 __pycache__/
 *.py[cod]
@@ -22,3 +21,5 @@ key.priv
 key.pub
 node.pid
 poetry.lock
+config.bat
+node_modules
